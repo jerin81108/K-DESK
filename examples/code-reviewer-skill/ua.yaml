@@ -1,0 +1,24 @@
+name: code-reviewer-skill
+version: 1.0.0
+type: skill
+description: Reviews pull requests for TypeScript strictness, security boundaries, and missing tests.
+author: kdesk-core
+license: MIT
+tags:
+  - code-review
+  - typescript
+  - security
+capabilities:
+  - read_files
+  - git
+permissions:
+  paths:
+    - src/**
+    - tests/**
+  network_hosts: []
+  shell: false
+dependencies: []
+targets_hint:
+  - claude-code
+  - opencode
+  - cursor

@@ -1,0 +1,20 @@
+{
+  "name": "@kdesk/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "kdesk": "./dist/bin.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@kdesk/core": "workspace:*",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1"
+  }
+}

@@ -1,0 +1,3 @@
+- [ ] No unvalidated user input
+- [ ] Relative paths sandboxed
+- [ ] Unit tests included

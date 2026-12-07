@@ -1,0 +1,168 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`@kdesk/core adapter registry & conversions > converts UA to claude-code (snapshot + lossy warnings + round-trip) 1`] = `
+[
+  {
+    "content": "---
+name: pr-security-audit
+description: Audits TypeScript pull requests for injection risks, secrets, and missing tests.
+allowed-tools: Read, Glob, Grep, Write, Edit, Bash, WebFetch, WebSearch
+---
+
+# PR Security Audit
+
+1. Inspect diff for unsafe shell calls.
+2. Verify Zod validation on all inputs.
+",
+    "path": ".claude/skills/pr-security-audit/SKILL.md",
+  },
+  {
+    "content": "- [ ] Check path sandboxing
+- [ ] Check YAML schema",
+    "path": ".claude/skills/pr-security-audit/assets/checklist.md",
+  },
+]
+`;
+
+exports[`@kdesk/core adapter registry & conversions > converts UA to cursor .mdc (snapshot + lossy warnings + round-trip) 1`] = `
+[
+  {
+    "content": "---
+description: Audits TypeScript pull requests for injection risks, secrets, and missing tests.
+globs:
+  - src/**
+  - tests/**
+alwaysApply: false
+---
+
+# PR Security Audit
+
+1. Inspect diff for unsafe shell calls.
+2. Verify Zod validation on all inputs.
+",
+    "path": ".cursor/rules/pr-security-audit.mdc",
+  },
+  {
+    "content": "- [ ] Check path sandboxing
+- [ ] Check YAML schema",
+    "path": ".cursor/rules/pr-security-audit-assets/checklist.md",
+  },
+]
+`;
+
+exports[`@kdesk/core adapter registry & conversions > converts UA to opencode (snapshot + lossy warnings + round-trip) 1`] = `
+[
+  {
+    "content": "---
+description: Audits TypeScript pull requests for injection risks, secrets, and missing tests.
+mode: skill
+tools:
+  read: true
+  write: true
+  edit: true
+  bash: true
+  webfetch: true
+permission:
+  bash: allow
+  edit: allow
+  webfetch: allow
+---
+
+# PR Security Audit
+
+1. Inspect diff for unsafe shell calls.
+2. Verify Zod validation on all inputs.
+",
+    "path": ".opencode/skill/pr-security-audit/SKILL.md",
+  },
+  {
+    "content": "- [ ] Check path sandboxing
+- [ ] Check YAML schema",
+    "path": ".opencode/skill/pr-security-audit/assets/checklist.md",
+  },
+]
+`;
+
+exports[`@kdesk/core adapter registry & conversions > converts UA to windsurf, codex, and antigravity with snapshots & round-trip 1`] = `
+[
+  {
+    "content": "---
+trigger: glob
+description: Audits TypeScript pull requests for injection risks, secrets, and missing tests.
+globs:
+  - src/**
+  - tests/**
+---
+
+# PR Security Audit
+
+1. Inspect diff for unsafe shell calls.
+2. Verify Zod validation on all inputs.
+",
+    "path": ".windsurf/rules/pr-security-audit.md",
+  },
+  {
+    "content": "- [ ] Check path sandboxing
+- [ ] Check YAML schema",
+    "path": ".windsurf/rules/pr-security-audit-assets/checklist.md",
+  },
+]
+`;
+
+exports[`@kdesk/core adapter registry & conversions > converts UA to windsurf, codex, and antigravity with snapshots & round-trip 2`] = `
+[
+  {
+    "content": "<!-- kdesk-ua: name=pr-security-audit version=1.2.0 type=skill -->
+# pr-security-audit
+
+> Audits TypeScript pull requests for injection risks, secrets, and missing tests.
+
+- Capabilities: read_files, write_files, run_shell, network
+- Shell allowed: yes
+
+# PR Security Audit
+
+1. Inspect diff for unsafe shell calls.
+2. Verify Zod validation on all inputs.
+",
+    "path": "AGENTS.md",
+  },
+  {
+    "content": "- [ ] Check path sandboxing
+- [ ] Check YAML schema",
+    "path": ".codex/pr-security-audit/assets/checklist.md",
+  },
+]
+`;
+
+exports[`@kdesk/core adapter registry & conversions > converts UA to windsurf, codex, and antigravity with snapshots & round-trip 3`] = `
+[
+  {
+    "content": "---
+name: pr-security-audit
+description: Audits TypeScript pull requests for injection risks, secrets, and missing tests.
+capabilities:
+  - read_files
+  - write_files
+  - run_shell
+  - network
+allowed_paths:
+  - src/**
+  - tests/**
+shell: true
+---
+
+# PR Security Audit
+
+1. Inspect diff for unsafe shell calls.
+2. Verify Zod validation on all inputs.
+",
+    "path": ".agent/skills/pr-security-audit/SKILL.md",
+  },
+  {
+    "content": "- [ ] Check path sandboxing
+- [ ] Check YAML schema",
+    "path": ".agent/skills/pr-security-audit/assets/checklist.md",
+  },
+]
+`;
