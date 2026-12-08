@@ -124,4 +124,19 @@ describe('@kdesk/web pages', () => {
     expect(screen.getByText('KDesk-Catalog Docs')).toBeInTheDocument();
     expect(screen.getByText(/1\. The UA \(Universal Agent\) Format/i)).toBeInTheDocument();
   });
+
+  it('renders interactive Pitch page with all key sections', () => {
+    render(
+      <MemoryRouter initialEntries={['/pitch']}>
+        <AppRoutes />
+      </MemoryRouter>
+    );
+
+    expect(screen.getByText('HACKATHON PITCH')).toBeInTheDocument();
+    expect(
+      screen.getByLabelText(/One definition\. Portable, verified, and reusable everywhere\./i)
+    ).toBeInTheDocument();
+    expect(screen.getByText('Key Safeguards')).toBeInTheDocument();
+    expect(screen.getByText('No TAM or revenue figures claimed.')).toBeInTheDocument();
+  });
 });

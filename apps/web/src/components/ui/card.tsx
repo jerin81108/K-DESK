@@ -9,10 +9,10 @@ export function Card({
   return (
     <div
       className={cn(
-        'rounded-[20px] border p-6 transition-shadow',
+        'rounded-[20px] border p-6 backdrop-blur-sm transition-all duration-200 hover:shadow-md',
         variant === 'lavender'
-          ? 'border-[#4B4FBF]/20 bg-[#DEDCF0]/60'
-          : 'border-black/10 bg-white shadow-sm',
+          ? 'border-[#4B4FBF]/20 bg-[#DEDCF0]/65'
+          : 'border-black/10 bg-white/90 shadow-sm',
         className
       )}
       {...props}

@@ -7,10 +7,37 @@
     background-color: #FAFAFC;
     color: #111111;
     font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
   }
 
   :focus-visible {
     outline: 2px solid #4B4FBF;
     outline-offset: 2px;
+  }
+}
+
+@media (pointer: fine) {
+  body.kdesk-custom-cursor,
+  body.kdesk-custom-cursor a,
+  body.kdesk-custom-cursor button {
+    cursor: none !important;
+  }
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
